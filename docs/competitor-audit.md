@@ -11,7 +11,7 @@
 
 ## Dostępne informacje od potencjalnych użytkowników
 
-Wstępne rozmowy ankietowe ze studentami przyniosły deklarację, że chcą dobierać muzykę do konkretnej sytuacji. Nie znamy liczby rozmów ani nie mamy udokumentowanych cytatów, przykładów rzeczywistego wyszukiwania czy częstotliwości problemu. Nie sprawdzono też konkurentów razem z uczestnikami. To słaby, jakościowy sygnał potrzeby, a nie potwierdzenie przewagi AI Music Profiler.
+Wstępne rozmowy ze studentami przyniosły deklarację, że chcą dobierać muzykę do konkretnej sytuacji. Nie znamy liczby rozmów ani nie mamy udokumentowanych cytatów, przykładów rzeczywistego wyszukiwania czy częstotliwości problemu. Nie sprawdzono też konkurentów razem z uczestnikami. To słaby, jakościowy sygnał potrzeby, a nie potwierdzenie przewagi AI Music Profiler.
 
 Projektowany przepływ różni się naciskiem na opis obecnego samopoczucia i pożądanego efektu (np. „pogodnie, ale spokojnie”), iteracyjne dopasowanie („trochę spokojniej”), brak logowania do przeglądania propozycji i opcjonalny zapis playlisty dopiero po połączeniu konta. **To założenia projektowe, nie przewagi potwierdzone w badaniu.** Odtwarzanie ma pozostać w Spotify; aplikacja nie ma sterować odtwarzaniem ani modyfikować istniejących playlist.
 
