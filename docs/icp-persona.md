@@ -5,13 +5,13 @@
 
 ## ICP w trzech zdaniach
 
-**Hipoteza ICP:** do pierwszych testów warto zaprosić studentów i inne osoby korzystające ze Spotify, które chcą dobrać muzykę do konkretnej sytuacji lub zmienić nastrój. Wstępne rozmowy ankietowe ze studentami dały deklarację, że chcą dobierać muzykę do sytuacji. Nie znamy liczby rozmów ani nie mamy potwierdzenia ich zachowań, częstotliwości problemu czy regularnego korzystania ze Spotify; przedział wieku z wcześniejszej wersji nie miał podstaw i został usunięty.
+**Hipoteza ICP:** do pierwszych testów warto zaprosić studentów i inne osoby korzystające ze Spotify, które chcą dobrać muzykę do konkretnej sytuacji lub zmienić nastrój. Wstępne rozmowy ze studentami dały deklarację, że chcą dobierać muzykę do sytuacji. Nie znamy liczby rozmów ani nie mamy potwierdzenia ich zachowań, częstotliwości problemu czy regularnego korzystania ze Spotify.
 
 ## Karta ICP
 
 | Pole | Opis |
 |---|---|
-| **Kto** | Segment do sprawdzenia: student lub inna osoba, która korzysta z muzyki w określonych sytuacjach. Rozmowy dotyczyły studentów, ale ich liczba i kryteria rekrutacji nie są udokumentowane. |
+| **Kto** | Segment do sprawdzenia: student lub inna osoba, która korzysta z muzyki w określonych sytuacjach. |
 | **Cel** | Opisać, jak się czuje, jak chce się poczuć lub czego potrzebuje podczas aktywności, a następnie dostać pasujące propozycje bez znajomości tytułów i gatunków. |
 | **Ból** | W rozmowach pojawiła się deklarowana potrzeba dobierania muzyki do sytuacji. Nie wiemy jeszcze, czy uczestnicy napotykają trudności przy konkretnym wyszukiwaniu ani jak duża jest frustracja. |
 | **Obecne rozwiązania** | Nieustalone. Gotowe playlisty, „Polubione utwory”, wyszukiwanie i pomijanie utworów były przykładami autorki, a nie zachowaniami przypisanymi rozmówcom. |
@@ -28,7 +28,7 @@ Osoba wraca autobusem do domu po ciężkim dniu. Chce poprawić sobie humor, ale
 
 1. Osoba opisuje sytuację, obecne samopoczucie i pożądany efekt, np. „wracam po ciężkim dniu i chcę czegoś pogodnego, ale spokojnego”.
 2. Otrzymuje krótką listę utworów z linkami do Spotify; do samego przeglądania nie łączy konta (założenie produktu do zweryfikowania).
-3. Jeśli lista jest zbyt energiczna, doprecyzowuje: „trochę spokojniej”.
+3. Jeśli piosenka jest zbyt energiczna, doprecyzowuje: „trochę spokojniej”.
 4. Po zaakceptowaniu listy może wybrać opcję zapisania playlisty. Dopiero wtedy aplikacja prosi o połączenie konta, jeśli taki dostęp będzie dozwolony.
 5. Odtwarzanie odbywa się w Spotify. Aplikacja nie uruchamia muzyki, nie zmienia kolejki ani nie modyfikuje istniejących playlist.
 
