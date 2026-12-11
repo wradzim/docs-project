@@ -8,7 +8,7 @@
 
 **Werdykt: PROCEED WITH CAUTION — najpierw sprawdź problem i zasady Spotify, nie buduj jeszcze integracji.**
 
-W rozmowach ankietowych ze studentami pojawiła się deklarowana potrzeba dobierania muzyki do konkretnej sytuacji. To sygnał do dalszego sprawdzenia, nie dowód częstotliwości ani zachowania: nie znamy liczby uczestników, nie zapisano konkretnych przykładów ostatniego szukania muzyki, a przepływ nie był testowany. Projekt ma dodatkowy wyróżnik do zweryfikowania: uwzględnienie tego, jak użytkownik się czuje i jak chce się poczuć, oraz możliwość dopracowania listy przed ewentualnym zapisaniem playlisty. Spotify ma własne funkcje playlist, a jego polityka dla deweloperów może ograniczać taki produkt.
+W rozmowach ze studentami pojawiła się deklarowana potrzeba dobierania muzyki do konkretnej sytuacji. To sygnał do dalszego sprawdzenia, nie dowód częstotliwości ani zachowania: nie znamy liczby uczestników, nie zapisano konkretnych przykładów ostatniego szukania muzyki, a przepływ nie był testowany. Projekt ma dodatkowy wyróżnik do zweryfikowania: uwzględnienie tego, jak użytkownik się czuje i jak chce się poczuć, oraz możliwość dopracowania listy przed ewentualnym zapisaniem playlisty. Spotify ma własne funkcje playlist, a jego polityka dla deweloperów może ograniczać taki produkt.
 
 | Filtr | Ocena wstępna | Co może pójść nie tak |
 |---|---|---|
