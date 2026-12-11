@@ -13,4 +13,4 @@ Dokumenty poniżej są wstępną analizą pomysłu według metodyki SaaS Archite
 
 **Status projektu:** wstępna walidacja; wszystkie oceny popytu, częstotliwości problemu i gotowości do zapłaty wymagają potwierdzenia.
 
-Zwracam uwagę na to, że chat nie zapytał mnie o nic dotyczącego mojego projektu tylko poprosił o jego opis, duża część tego co napisał jest wymyślone przez niego. Dokumentacja opisująca to co faktycznie będzie posiadał projekt będzie widniała w osobnym pliku.
+Zwracam uwagę na to, że chat nie zapytał mnie o nic dotyczącego mojego projektu tylko poprosił o jego opis, duża część tego co napisał jest wymyślone przez niego.
